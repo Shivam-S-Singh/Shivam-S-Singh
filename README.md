@@ -1,4 +1,4 @@
-<img src="LinkedinBanner.jfif" alt="Banner" width="100%">
+<img src="LinkedinBanner.jfif" alt="Banner" width="100%" height="80%">
 
 ## Hello there 👋 I'm Shivam
 
