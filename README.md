@@ -1,6 +1,6 @@
 <div align="center">
   
-![Banner](LinkedinBanner.jfif)
+<img src="LinkedinBanner.jfif" alt="Banner" width="100%">
 
 </div>
 
