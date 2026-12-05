@@ -1,3 +1,5 @@
+![Banner](LinkedinBanner.jfif)
+
 ## Hello there 👋 I'm Shivam
 
 I see networks as evolving organic ecosystems, not static infrastructure, that must adapt and grow alongside the organizations that they serve. 
