@@ -1,5 +1,6 @@
 ## Hello there 👋 I'm Shivam
 I see networks as evolving organic ecosystems, not static infrastructure, that must adapt and grow alongside the organizations that they serve. 
+
 My mission is to build scalable infrastructure that meets today's demands while anticipating tomorrow's challenges.
 
 ### Work I enjoy doing most:
@@ -12,7 +13,7 @@ My mission is to build scalable infrastructure that meets today's demands while 
 ⚙️ **Network automation** — exploring ways to make network operations more programmable, consistent, and efficient.
 
 ### What I am currently working on:
-[Final Year Project](https://github.com/Shivam-S-Singh/COSTAATT_Final_Project): My final year project which is on applying DevOps to address challenges associated with managing Campus Area Networks.
+[NetDevOps on Campus Area Networks](https://github.com/Shivam-S-Singh/COSTAATT_Final_Project) : My final year project which is on applying DevOps to address challenges associated with managing Campus Area Networks.
 
 
 
