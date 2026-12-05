@@ -1,4 +1,8 @@
+<div align="center">
+  
 ![Banner](LinkedinBanner.jfif)
+
+</div>
 
 ## Hello there 👋 I'm Shivam
 
