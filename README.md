@@ -1,8 +1,4 @@
-<div align="center">
-  
 <img src="LinkedinBanner.jfif" alt="Banner" width="100%">
-
-</div>
 
 ## Hello there 👋 I'm Shivam
 
