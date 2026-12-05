@@ -2,7 +2,7 @@
 
 ## Hello there 👋 I'm Shivam
 
-I see networks as evolving organic ecosystems, not static infrastructure, that must adapt and grow alongside the organizations that they serve. 
+Networks are evolving organic ecosystems that must adapt and grow alongside the organizations that they serve. 
 
 My mission is to build scalable infrastructure that meets today's demands while anticipating tomorrow's challenges.
 
