@@ -3,6 +3,8 @@ I see networks as evolving organic ecosystems, not static infrastructure, that m
 
 My mission is to build scalable infrastructure that meets today's demands while anticipating tomorrow's challenges.
 
+---
+
 ### Work I enjoy doing most:
 🌐 **Network design and architecture** — conceptualizing and designing network infrastructure.and modeling it in Draw.io which is my diagramming tool of choice.
 
@@ -11,6 +13,8 @@ My mission is to build scalable infrastructure that meets today's demands while 
 🧪 **Simulation and experimentation** — using GNS3 and EVE-NG to build lab environments, explore different technologies, and see how things behave in practice.
 
 ⚙️ **Network automation** — exploring ways to make network operations more programmable, consistent, and efficient.
+
+---
 
 ### What I am currently working on:
 [NetDevOps on Campus Area Networks](https://github.com/Shivam-S-Singh/COSTAATT_Final_Project) : My final year project which is on applying DevOps to address challenges associated with managing Campus Area Networks.
