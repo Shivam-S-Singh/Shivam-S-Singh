@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hello there 👋 I'm Shivam
+I see networks as evolving organic ecosystems, not static infrastructure, that must adapt and grow alongside the organizations that they serve. 
+My mission is to build scalable infrastructure that meets today's demands while anticipating tomorrow's challenges.
 
-<!--
-**Shivam-S-Singh/Shivam-S-Singh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Work I enjoy doing most:
+🌐 **Network design and architecture** — conceptualizing and designing network infrastructure.and modeling it in Draw.io which is my diagramming tool of choice.
 
-Here are some ideas to get you started:
+🔎 **Packet analysis and troubleshooting** — investigating packet captures to understand traffic flows, identify network issues and security-related events.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🧪 **Simulation and experimentation** — using GNS3 and EVE-NG to build lab environments, explore different technologies, and see how things behave in practice.
+
+⚙️ **Network automation** — exploring ways to make network operations more programmable, consistent, and efficient.
+
+### What I am currently working on:
+[Final Year Project](https://github.com/Shivam-S-Singh/COSTAATT_Final_Project): My final year project which is on applying DevOps to address challenges associated with managing Campus Area Networks.
+
+
+
