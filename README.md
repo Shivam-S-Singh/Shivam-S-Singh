@@ -9,7 +9,7 @@ My mission is to build scalable infrastructure that meets today's demands while 
 ---
 
 ### Work I enjoy doing most:
-🌐 **Network design and architecture** — conceptualizing and designing network infrastructure.and modeling it in Draw.io which is my diagramming tool of choice.
+🌐 **Network design and architecture** — conceptualizing and designing network infrastructure. Draw.io is my tool of choice.
 
 🔎 **Packet analysis and troubleshooting** — investigating packet captures to understand traffic flows, identify network issues and security-related events.
 
