@@ -20,7 +20,7 @@ My mission is to build scalable infrastructure that meets today's demands while 
 ---
 
 ### What I am currently working on:
-[NetDevOps on Campus Area Networks](https://github.com/Shivam-S-Singh/COSTAATT_Final_Project) : My final year project which is on applying DevOps to address challenges associated with managing Campus Area Networks.
+[NetDevOps on Campus Area Networks](https://github.com/Shivam-S-Singh/COSTAATT_Final_Project) : My final-year project, exploring how DevOps principles and practices can be applied to address the challenges of managing Campus Area Networks.
 
 
 
