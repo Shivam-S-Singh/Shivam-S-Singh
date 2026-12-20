@@ -1,4 +1,4 @@
-<img src="LinkedinBanner.jfif" alt="Banner" width="100%">
+<img src="githubWallpaper.jpg" alt="Banner" width="100%">
 
 ## Hello there 👋 I'm Shivam
 
